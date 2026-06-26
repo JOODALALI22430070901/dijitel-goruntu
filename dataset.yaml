@@ -1,0 +1,8 @@
+path: ../datasets/is_guvenligi
+train: images/train
+val: images/val
+
+names:
+  0: Person
+  1: Helmet
+  2: Vest
