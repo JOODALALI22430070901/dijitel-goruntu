@@ -1,0 +1,1 @@
+# dijitel-goruntu
